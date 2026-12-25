@@ -7,7 +7,7 @@ is AnyCPU, so the same DLL runs in both clients.
 
 ## Installation
 
-Ready-made package: `dist/MyLyrics-v2.2.2.311.mpe1` - install it from MediaPortal Configuration via
+Ready-made package: `dist/MyLyrics-v2.2.2.312.mpe1` - install it from MediaPortal Configuration via
 *Extensions -> File -> Install package*.
 
 Do not use the online catalogue tile for this plugin: it still offers the old
@@ -31,3 +31,8 @@ msbuild source/LyricsEngine/LyricsEngine.csproj /t:Rebuild /p:Configuration=Rele
 * package validated structurally and installed headless via MpeCore
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.

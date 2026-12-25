@@ -1,0 +1,37 @@
+{
+  "name": "MyLyrics",
+  "id": "acdc23fa-19b4-4867-bf25-176e79753869",
+  "version": [
+    2,
+    2,
+    2,
+    312
+  ],
+  "author": "yoavain",
+  "homepage": "http://wiki.team-mediaportal.com/1_MEDIAPORTAL_1/17_Extensions/3_Plugins/MyLyrics",
+  "forum_page": "http://forum.team-mediaportal.com/my-lyrics-plugin-163/",
+  "description": "MyLyrics displays the lyric of the currently played song inside MediaPortal.\n\n\n\nThe plugin can show LRC's and plain lyrics. It uses both musictags and online searches to find lyrics.\n\n",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{abae78ba-a6d6-4946-b5f3-c1ca2384dd94}-LyricsEngine.dll",
+      "dest": "%Base%\\LyricsEngine.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{e5302754-efe1-45b0-857d-0cad58a6d6e9}-TranslateProvider.dll",
+      "dest": "%Base%\\TranslateProvider.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{f46ec3b0-6cc4-4cde-ac31-435c250e43a3}-MyLyrics.dll",
+      "dest": "%Base%\\plugins\\Windows\\MyLyrics.dll",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "packaging/payload/{740f5180-49b0-436c-8449-55e38c224f2e}-GoogleTranslateAPI.dll",
+      "dest": "%Base%\\GoogleTranslateAPI.dll",
+      "update": "AlwaysOverwrite"
+    }
+  ]
+}
